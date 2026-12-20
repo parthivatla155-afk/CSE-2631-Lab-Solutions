@@ -1,0 +1,6 @@
+{
+  "name": "CSE 2631 Lab Solutions",
+  "description": "Complete Java solutions, interactive step-by-step visual traces, dry runs, and viva Q&A for all four ITER SOA Algorithm Analysis & Design-1 (CSE 2631) lab test papers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
